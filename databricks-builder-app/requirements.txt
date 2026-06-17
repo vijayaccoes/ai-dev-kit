@@ -1,4 +1,4 @@
-aiofile==3.9.0
+aiofile==3.11.1
     # via py-key-value-aio
 alembic==1.18.4
     # via
