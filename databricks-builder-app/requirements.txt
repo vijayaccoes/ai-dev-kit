@@ -543,7 +543,7 @@ watchfiles==1.1.1
     # via
     #   fastmcp
     #   uvicorn
-wcwidth==0.6.0
+wcwidth==0.8.1
     # via prettytable
 websockets==16.0
     # via
