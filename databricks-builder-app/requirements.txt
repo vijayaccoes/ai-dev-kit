@@ -313,7 +313,7 @@ plutoprint==0.19.0
     # via databricks-builder-app
 prettytable==3.17.0
     # via skops
-protobuf==4.25.9
+protobuf==7.35.1
     # via
     #   databricks-builder-app
     #   databricks-sdk
